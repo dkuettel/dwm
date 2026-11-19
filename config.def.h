@@ -6,13 +6,13 @@ static const unsigned int snap      = 32;       /* snap pixel */
 static const int showbar            = 1;        /* 0 means no bar */
 static const int topbar             = 1;        /* 0 means bottom bar */
 #ifdef HOST_default
-	static const char *fonts[]          = { "IosevkaTerm Nerd Font:style=Medium:size=15" };
-	static const char dmenufont[]       = "IosevkaTerm Nerd Font:style=Medium:size=15";
+	static const char *fonts[]          = { "IosevkaTerm Nerd Font:style=Medium:size=12" };
+	static const char dmenufont[]       = "IosevkaTerm Nerd Font:style=Medium:size=12";
 #endif
 #ifdef HOST_flat
 	// TODO probably not needed anymore? since dpi is respected?
-	static const char *fonts[]          = { "IosevkaTerm Nerd Font:style=Medium:size=15" };
-	static const char dmenufont[]       = "IosevkaTerm Nerd Font:style=Medium:size=15";
+	static const char *fonts[]          = { "IosevkaTerm Nerd Font:style=Medium:size=12" };
+	static const char dmenufont[]       = "IosevkaTerm Nerd Font:style=Medium:size=12";
 #endif
 static const char col_gray1[]       = "#222222";
 static const char col_gray2[]       = "#444444";
